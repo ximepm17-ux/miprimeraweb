@@ -1,0 +1,112 @@
+
+body{
+    background-color: #420230;
+    color: #ffffff;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header{
+    background-color: #8c0458;
+    text-align: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman';
+    padding: 0px;
+    border-bottom: 5px solid #888c3e;
+    padding-bottom: 0px;
+    }
+
+
+    header .logo{
+        max-height: 270px;
+        margin-bottom: 0px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    header h1{
+    font-size: 5rem;
+    color: #888c3e;
+    margin: 0;
+    margin-bottom: 0;
+    letter-spacing: 20px;
+    }
+
+    header p{
+    font-size: 35px;
+    color: #ffffff;
+    margin: 0;
+    margin-top: 0;
+    margin-bottom: 20px;
+    }
+
+main{
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+main section{
+    background-color: #460534;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #888c3e;
+    border-right: 5px solid #888c3e;
+    border-bottom: 5px solid #888c3e;
+    border-top: 5px solid #888c3e;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+}
+
+section h2{
+    color: #c23b8e;
+    margin-top: 0;
+    border-bottom: 1px solid #384f1e;
+    padding-bottom: 10px;
+}
+
+section img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #384f1e;
+}
+
+section .Ben{
+    width: 680px;
+    height: 450px;
+    object-fit: cover;
+
+}
+
+
+#carouselExample{
+    margin: 0 auto;
+    max-width: 60%;
+
+}
+
+footer ul{
+    color: #ffffff;
+    padding-left: 20px;
+    list-style-type: none;
+}
+
+footer ul li{
+    margin-bottom: 10px;
+}
+
+footer{
+    background-color: #8c0458;
+    text-align:center;
+    padding: 20px;
+    color: #888c3e;
+    font-size: 1rem;
+    border-top: 1px solid #888c3e;
+    margin-top: 50px;
+}
